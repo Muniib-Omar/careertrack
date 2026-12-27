@@ -1,0 +1,29 @@
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 120 120"
+  fill="none"
+>
+  <title>CareerTrack Pathway Logo</title>
+
+  <path
+    d="M26 98 V59 Q26 38 47 38 H67 Q88 38 88 17"
+    stroke="#818CF8"
+    stroke-width="13"
+    stroke-linecap="round"
+  />
+
+  <path
+    d="M52 98 V77 Q52 64 65 64 H76 Q105 64 105 35"
+    stroke="#4F46E5"
+    stroke-width="13"
+    stroke-linecap="round"
+  />
+
+  <circle
+    cx="88"
+    cy="17"
+    r="6.5"
+    fill="#E0E7FF"
+  />
+</svg>
